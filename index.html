@@ -328,30 +328,24 @@
       display: block; width: calc(100% + 3rem); height: 160px; object-fit: cover;
       margin: -1.75rem -1.5rem 1.1rem;
     }
-    /* 스쿠버다이빙 (오픈 예정): 사진 대신 로고, 아래쪽에 가로로 넓게 */
-    .programs-grid { grid-template-columns: repeat(4, 1fr); }
-    .program-card.program-soon { grid-column: 1 / -1; display: grid; grid-template-columns: 260px 1fr;
-      grid-template-rows: auto auto 1fr; column-gap: 1.75rem; padding: 0 1.75rem 0 0; align-items: start; }
-    .program-soon .soon-logo { grid-row: 1 / span 3; width: 100%; height: 100%; min-height: 150px; margin: 0;
-      background: linear-gradient(135deg, #0a1628 0%, #12305a 100%); display: flex; flex-direction: column;
-      align-items: center; justify-content: center; gap: 6px; }
-    .program-soon .program-name { margin-top: 1.6rem; }
-    .program-soon .program-tag { justify-self: start; margin-bottom: 1.5rem; }
-    .soon-mark { color: #fff; font-size: 30px; font-weight: 800; letter-spacing: 1px; line-height: 1; }
+    /* 스쿠버다이빙 (오픈 예정): 사진 대신 로고, 키즈 옆에 같은 모양으로 */
+    .programs-section .container { max-width: 1120px; }
+    .programs-grid { grid-template-columns: repeat(5, 1fr); }
+    .program-soon .soon-logo { background: linear-gradient(135deg, #0a1628 0%, #12305a 100%); display: flex;
+      flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+    .soon-mark { color: #fff; font-size: 24px; font-weight: 800; letter-spacing: 0.5px; line-height: 1; }
     .soon-mark span { color: var(--blue-light); }
-    .soon-sub { color: rgba(255,255,255,0.6); font-size: 11px; font-weight: 600; letter-spacing: 3px; }
-    .soon-badge { display: inline-block; vertical-align: 2px; margin-left: 6px; background: #FEE500; color: #191919;
-      font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; letter-spacing: 0; }
+    .soon-sub { color: rgba(255,255,255,0.6); font-size: 10px; font-weight: 600; letter-spacing: 2.5px; }
+    .program-soon .soon-logo { position: relative; }
+    .soon-badge { position: absolute; top: 10px; right: 10px; background: #FEE500; color: #191919;
+      font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; letter-spacing: 0; white-space: nowrap; }
     .program-card.program-soon:hover .soon-logo { transform: none; }
-    @media (max-width: 900px) { .programs-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 1000px) { .programs-grid { grid-template-columns: repeat(3, 1fr); } }
     @media (max-width: 640px) {
-      .program-card.program-soon { grid-template-columns: 112px 1fr; column-gap: 16px; padding: 14px 16px 14px 14px; }
-      .program-soon .soon-logo { width: 112px; height: 112px; min-height: 0; border-radius: 12px; gap: 4px; }
-      .program-soon .program-name { margin-top: 2px; }
-      .program-soon .program-tag { margin-bottom: 0; }
-      .soon-mark { font-size: 19px; letter-spacing: 0.5px; }
+      .program-soon .soon-logo { gap: 4px; }
+      .soon-mark { font-size: 19px; }
       .soon-sub { font-size: 8px; letter-spacing: 1.5px; }
-      .soon-badge { margin-left: 4px; }
+      .soon-badge { top: 6px; right: 6px; font-size: 10px; padding: 1px 6px; }
     }
     .gallery-section { background: #fff; }
     .gallery-more { text-align: center; margin-top: 2.5rem; }
@@ -936,9 +930,10 @@
           <div class="program-photo soon-logo" aria-hidden="true">
             <span class="soon-mark">BLUE<span>DOG</span></span>
             <span class="soon-sub">SCUBA DIVING</span>
+            <span class="soon-badge">오픈 예정</span>
           </div>
-          <div class="program-name">스쿠버다이빙 <span class="soon-badge">오픈 예정</span></div>
-          <div class="program-desc">블루독에서 스쿠버다이빙 과정을 준비 중이에요. 오픈 소식이 궁금하면 카카오톡으로 물어봐 주세요.</div>
+          <div class="program-name">스쿠버다이빙</div>
+          <div class="program-desc">블루독 스쿠버다이빙 과정을 준비 중이에요. 오픈 소식은 카카오톡으로 물어봐 주세요.</div>
           <span class="program-tag">카톡으로 오픈 소식 받기</span>
         </a>
       </div>
