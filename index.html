@@ -340,12 +340,17 @@
     .soon-badge { position: absolute; top: 10px; right: 10px; background: #FEE500; color: #191919;
       font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; letter-spacing: 0; white-space: nowrap; }
     .program-card.program-soon:hover .soon-logo { transform: none; }
+    .program-card.program-new { position: relative; }
+    .new-badge { position: absolute; top: 10px; left: 10px; background: #E5484D; color: #fff;
+      font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+      box-shadow: 0 2px 8px rgba(229,72,77,0.4); letter-spacing: 0.3px; z-index: 1; }
     @media (max-width: 1000px) { .programs-grid { grid-template-columns: repeat(3, 1fr); } }
     @media (max-width: 640px) {
       .program-soon .soon-logo { gap: 4px; }
       .soon-mark { font-size: 19px; }
       .soon-sub { font-size: 8px; letter-spacing: 1.5px; }
       .soon-badge { top: 6px; right: 6px; font-size: 10px; padding: 1px 6px; }
+      .new-badge { top: 20px; left: 20px; font-size: 10px; padding: 2px 7px; }
     }
     .gallery-section { background: #fff; }
     .gallery-more { text-align: center; margin-top: 2.5rem; }
@@ -929,8 +934,9 @@
           <div class="program-desc">프리다이빙을 직업으로. 전문 강사 자격증 취득 및 실전 교육 역량을 키웁니다.</div>
           <span class="program-tag">전문가 과정</span>
         </a>
-        <a href="kids.html" class="program-card">
-          <img class="program-photo" src="images/kids-hero.jpg" alt="푸른 수영장에서 두 팔을 뻗어 잠수하는 아이" loading="lazy" style="object-position: 49% center;">
+        <a href="kids.html" class="program-card program-new">
+          <img class="program-photo" src="images/prog-kids-winter.jpg" alt="산타 모자를 쓴 물개, 거북이, 돌고래 캐릭터가 마스크와 오리발을 들고 있는 키즈 프리다이빙 그림" loading="lazy" style="object-position: 40% center;">
+          <span class="new-badge">NEW 오픈</span>
           <div class="program-name">키즈 프리다이빙</div>
           <div class="program-desc">만 6세부터! AIDA 돌핀·주니어 과정. 아이의 속도에 맞춘 1:1 수업, 장비 무상 렌탈.</div>
           <span class="program-tag">어린이 전용</span>
