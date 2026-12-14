@@ -25,3 +25,26 @@
   b.innerHTML = '<a href="' + URL + '" target="_blank" rel="noopener">' + talk + '카카오톡으로 수강 문의하기</a>';
   document.body.appendChild(f); document.body.appendChild(b);
 })();
+
+// 공통 내비게이션
+(() => {
+  const button = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('menu');
+  if (!button || !menu) return;
+  function expand(open) {
+    button.setAttribute('aria-expanded', String(open));
+    button.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    menu.classList.toggle('open', open);
+  }
+  button.onclick = () => expand(!menu.classList.contains('open'));
+  document.addEventListener('click', e => {
+    if (!button.contains(e.target)) expand(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.classList.contains('open')) {
+      expand(false);
+      button.focus();
+    }
+  });
+  matchMedia('(max-width: 1100px)').addEventListener('change', () => expand(false));
+})();

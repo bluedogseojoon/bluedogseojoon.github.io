@@ -1,0 +1,9 @@
+body { word-break:keep-all; overflow-wrap:anywhere; letter-spacing:-.02em; }
+header { background:linear-gradient(115deg,#041e32,#075572); padding-block:32px 44px; }
+header .brand { color:#86efea; opacity:1; font:700 12px system-ui; letter-spacing:.14em; text-decoration:none; }
+header h1 { font-size:clamp(26px,4vw,34px); letter-spacing:-.045em; margin-block:12px 6px; }
+header p { font-size:15px; opacity:1; line-height:1.65; }
+.card { border-radius:18px; box-shadow:0 8px 30px #0629390a; }
+.card input:not([type=checkbox]),.card textarea,.card select {font-size:16px}
+.submit {border-radius:12px; background-color:#08647b}
+:focus-visible {outline:3px solid #16acc5; outline-offset:3px}

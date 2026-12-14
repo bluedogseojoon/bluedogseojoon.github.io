@@ -361,3 +361,67 @@ footer { padding: 3rem 2rem calc(3rem); }
 .what-box p { color: rgba(255,255,255,0.9) !important; }
 /* 휴대폰에서만 원하는 위치에서 줄바꿈 */
 @media (max-width: 640px) { .m-line { display: block; } }
+
+/* 블루독 — 공통 화면 */
+:root { --navy:#061f32; --blue:#086681; --navy-mid:#094963; --gray-500:#506478; --gray-100:#f1f7f9; }
+html { scroll-padding-top:64px }
+body { word-break:keep-all; overflow-wrap:break-word; }
+:focus-visible { outline:3px solid #19b8ca; outline-offset:4px }
+nav { background:rgba(4,26,43,.95)!important; padding-inline:max(4vw, (100vw - 1320px)/2); height:64px; }
+nav .logo { font:800 clamp(14px,1.4vw,19px) system-ui; letter-spacing:.025em; white-space:nowrap }
+.logo span,.hero h1 em { color:#84ede6; font-style:normal }
+nav .nav-links { gap:clamp(16px,1.8vw,30px) }
+nav .nav-links a { color:#e3eff6; white-space:nowrap; font-weight:600 }
+.menu-toggle { display:none }
+.hero {background-color:#041e32; background-blend-mode:multiply,normal}
+.hero .hero-badge { color:#a5f7ef; background:none; border:none; padding:0; font:700 12px system-ui; letter-spacing:.21em; margin-bottom:22px }
+.hero .hero-badge::before { content:""; display:inline-block; width:32px; height:2px; background:currentColor; margin:0 12px 4px 0 }
+.hero h1 {font-size:clamp(32px,4.4vw,64px); line-height:1.2; letter-spacing:-.05em}
+.hero .hero-desc {color:#edf6fb; line-height:1.75; letter-spacing:-.025em; text-wrap:pretty}
+.hero .hero-tag {background:#041f34ad; color:white; font-size:14px}
+.hero.hero-main { background-blend-mode:normal; background-color:#041b2e; }
+.hero-main .hero-content {max-width:none}
+.hero-main .scroll-hint {display:none}
+.hero-main .btn-primary,.hero-main .btn-outline {border-radius:12px; font-weight:700; min-height:50px; padding:15px 24px; font-size:16px}
+.hero-main .btn-primary {background:#84ede6; color:#032337}
+.hero-main .btn-primary::after {content:' ↓'; margin-left:6px}
+.hero-main .btn-primary:hover {background:#c0fff8}
+@media(min-width:641px){
+ .hero.hero-main {min-height:clamp(600px,83svh,900px); padding:112px 6vw 66px; background-image:linear-gradient(90deg,#041b2e 0%,#041b2ef5 27%,#041b2e88 49%,transparent 72%),url('../images/hero-main-desktop.jpg'); background-size:100% 100%,max(76%,790px) auto; background-position:center,right center}
+ .hero-main .hero-content {margin-left:max(1vw,(88vw - 1200px)/2)}
+ .hero-main h1 {font-size:clamp(42px,5vw,78px)}
+}
+.stats-bar {background:#061f32; border-top:1px solid #ffffff25; padding-block:30px}
+.stat-num {color:#99efe8; font-size:clamp(25px,2.6vw,38px)}
+.stat-label,.reason-desc,.tour-desc {color:#d7e6ef}
+.section-title {font-size:clamp(28px,3.2vw,46px); line-height:1.25; letter-spacing:-.045em}
+.section-label::before {width:26px; height:2px; border-radius:0}
+.section-sub,.profile-desc,.inst-desc,.level-desc,.review-text,.faq-a,.program-desc,.step-desc,.trust-desc {font-size:16px; line-height:1.75; letter-spacing:-.02em}
+.program-card,.level-card,.review-card,.inst-card,.tour-card {border-radius:18px; box-shadow:0 6px 24px #082a410d}
+.program-name {font-size:20px; letter-spacing:-.035em}
+.program-desc,.trust-desc,.step-desc {color:#435b6d}
+.sched-banner {background:#e2f5f5; color:#083448; box-shadow:none; border:1px solid #c2e6e7}
+.sched-banner .sb-go {background:#07596c; color:white}
+.sched-banner small {font-size:14px; opacity:1}
+@media(max-width:1100px){
+ nav .nav-links,nav .nav-cta {display:none}
+ nav .menu-toggle {display:grid; place-items:center; width:44px; height:44px; background:none; border:none; cursor:pointer}
+ .menu-toggle span {width:23px; height:2px; background:white; box-shadow:0 7px white,0 -7px white}
+ .menu-toggle[aria-expanded=true] span {transform:rotate(45deg); box-shadow:none}
+ .menu-toggle[aria-expanded=true] span::after {content:''; display:block; height:2px; background:white; transform:rotate(90deg)}
+ nav .nav-links.open {position:absolute; inset:64px 0 auto; display:flex; flex-direction:column; align-items:stretch; gap:0; padding:8px 5vw 18px; background:#061f32; max-height:calc(100dvh - 64px); overflow:auto}
+ nav .nav-links.open a {display:block; padding:14px 0; border-bottom:1px solid #ffffff20; font-size:16px}
+}
+@media(max-width:640px){
+ .hero h1 {font-size:clamp(27px,7.6vw,39px)}
+ .hero.hero-main {padding:calc(64px + 85vw) 5vw 36px; background-color:#0a1628}
+ .hero-main h1 {font-size:clamp(34px,9.6vw,48px)}
+ .hero-main .hero-desc {font-size:clamp(14px,4vw,17px); line-height:1.65}
+ .hero-main .hero-desc br {display:block}
+ .hero-main .hero-btns>* {padding:14px 6px; flex:1; font-size:15px}
+ .program-name {font-size:17px}
+ .program-desc,.trust-desc,.reason-desc {font-size:15px;line-height:1.6}
+ .program-card {grid-template-columns:27vw 1fr;column-gap:12px}
+ .program-photo {width:100%;height:100%;min-height:108px}
+ .sched-banner .sb-ico {display:none}
+}
