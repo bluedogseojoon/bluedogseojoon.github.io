@@ -758,7 +758,8 @@
   <!-- 네비게이션 -->
   <nav>
     <a href="#" class="logo">BLUE<span>DOG</span> FREEDIVING</a>
-    <ul class="nav-links">
+    <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="메뉴 열기"><span></span></button>
+    <ul class="nav-links" id="menu">
       <li><a href="#about">소개</a></li>
       <li><a href="#programs">프로그램</a></li>
       <li><a href="instructors.html">강사 소개</a></li>
@@ -767,10 +768,7 @@
       <li><a href="#location">오시는 길</a></li>
       <li><a href="#contact">문의</a></li>
     </ul>
-    <a href="http://pf.kakao.com/_exhUms/chat" target="_blank" class="nav-cta">카카오로 문의하기</a>
-    <button class="hamburger" aria-label="메뉴 열기">
-      <span></span><span></span><span></span>
-    </button>
+    <a href="https://pf.kakao.com/_exhUms/chat" target="_blank" class="nav-cta">카카오톡 문의</a>
   </nav>
 
   <!-- 히어로 -->
@@ -783,17 +781,17 @@
     </div>
     <div class="hero-content">
       <div class="hero-badge">BUSAN · FREEDIVING</div>
-      <h1>바다와 하나되는<br><em>자유로운 호흡</em></h1>
+      <h1>바다와 하나 되는<br><em>자유로운 호흡</em></h1>
       <p class="hero-desc">
-        7년차 대표 강사가 이끄는 부산 프리다이빙 교육 팀.<br>
-        체험부터 강사 과정까지, 모든 단계를 함께합니다.
+        부산 블루독에서 프리다이빙을 배워보세요.<br>
+        첫 체험부터 강사 과정까지 함께합니다.
       </p>
       <div class="hero-btns">
         <button class="btn-primary" onclick="document.getElementById('programs').scrollIntoView({behavior:'smooth'})">
           프로그램 보기
         </button>
-        <a href="http://pf.kakao.com/_exhUms/chat" target="_blank" class="btn-outline">
-          카카오로 문의하기
+        <a href="https://pf.kakao.com/_exhUms/chat" target="_blank" class="btn-outline">
+          카카오톡 문의
         </a>
       </div>
     </div>
@@ -995,7 +993,7 @@
           </div>
         </a>
       </div>
-      <p class="tour-note">투어 일정은 수시로 모집해요. <a href="http://pf.kakao.com/_exhUms/chat" target="_blank">카카오톡으로 다음 투어 문의하기 →</a></p>
+      <p class="tour-note">투어 일정은 수시로 모집해요. <a href="https://pf.kakao.com/_exhUms/chat" target="_blank">카카오톡으로 다음 투어 문의하기 →</a></p>
     </div>
   </section>
 
@@ -1117,7 +1115,7 @@
     <div class="container">
       <h2>궁금한 점이 있으신가요?</h2>
       <p>카카오톡으로 편하게 문의해주세요. 빠르게 답변드립니다.</p>
-      <a href="http://pf.kakao.com/_exhUms/chat" target="_blank" class="btn-primary" style="display:inline-block;text-decoration:none;">
+      <a href="https://pf.kakao.com/_exhUms/chat" target="_blank" class="btn-primary" style="display:inline-block;text-decoration:none;">
         카카오톡으로 문의하기
       </a>
     </div>
@@ -1137,7 +1135,7 @@
           <dd>오전 9시 ~ 오후 9시</dd>
           <dt>문의</dt>
           <dd>
-            <a href="http://pf.kakao.com/_exhUms/chat" target="_blank"
+            <a href="https://pf.kakao.com/_exhUms/chat" target="_blank"
                style="color:var(--blue);text-decoration:none;font-weight:500;">
               카카오톡 채널로 문의하기 →
             </a>
@@ -1171,13 +1169,7 @@
     </ul>
   </footer>
 
-  <script>
-    // 모바일 햄버거 메뉴: 누르면 메뉴가 열리고, 메뉴 항목을 누르면 닫힘
-    const burger = document.querySelector('.hamburger');
-    const links = document.querySelector('.nav-links');
-    burger.addEventListener('click', () => links.classList.toggle('open'));
-    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
-  </script>
+
 
   <script>
     document.querySelectorAll('.faq-q').forEach(q => {
