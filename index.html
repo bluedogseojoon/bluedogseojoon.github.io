@@ -755,6 +755,25 @@
     .sched-banner small { display: block; font-size: 13px; opacity: .85; margin-top: 2px; }
     .sched-banner .sb-go { font-weight: 700; font-size: 14px; background: #fff; color: #0B2545; padding: 8px 14px; border-radius: 999px; white-space: nowrap; }
     @media (max-width: 480px) { .sched-banner { padding: 16px; gap: 10px; } .sched-banner b { font-size: 15px; } .sched-banner small { font-size: 12px; } .sched-banner .sb-go { padding: 7px 10px; font-size: 13px; } }
+    /* 프로그램 카드: 가격 + 혜택 한 줄 */
+    .program-price { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--gray-300); }
+    .program-price b { display: block; font-size: 17px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+    .program-price small { display: inline-block; margin-top: 6px; font-size: 12px; line-height: 1.45; color: #8a5a00;
+      background: #FFF6D6; padding: 3px 8px; border-radius: 8px; }
+    .program-card .program-tag { margin-top: 10px; }
+    /* 히어로: 위쪽 한 줄 훅 + 핵심 단어 강조 */
+    .hero-hook { display: inline-block; margin-bottom: 1.1rem; padding: 6px 14px; border-radius: 999px;
+      background: rgba(254,229,0,0.14); border: 1px solid rgba(254,229,0,0.45); color: #FEE500;
+      font-size: 14px; font-weight: 700; letter-spacing: -0.01em; }
+    .hero-desc mark { background: none; color: #FEE500; font-weight: 700; }
+    @media (max-width: 640px) {
+      .programs-section .program-card { grid-template-rows: auto auto auto 1fr !important; }
+      .programs-section .program-photo { grid-row: 1 / span 4 !important; }
+      .program-price { margin-top: 8px; padding-top: 7px; }
+      .program-price b { font-size: 15px; }
+      .program-price small { font-size: 11.5px; margin-top: 4px; }
+      .hero-hook { font-size: 13px; padding: 5px 12px; margin-bottom: 0.8rem; }
+    }
   </style>
   <link rel="stylesheet" href="assets/polish.css" />
 </head>
@@ -785,11 +804,11 @@
       <div class="circle"></div>
     </div>
     <div class="hero-content">
-      <div class="hero-badge">BUSAN · FREEDIVING</div>
+      <div class="hero-hook">수영 못해도 괜찮아요</div>
       <h1>바다와 하나 되는<br><em>자유로운 호흡</em></h1>
       <p class="hero-desc">
-        첫 체험부터 강사 과정까지,<br>
-        부산 블루독에서 내 속도에 맞춰 배워 보세요.
+        <mark>7년차 AIDA 강사</mark>와 함께 첫 체험부터 강사 과정까지,<br>
+        <mark>700명+</mark>이 수료한 부산 블루독에서 내 속도에 맞춰 배워 보세요.
       </p>
       <div class="hero-btns">
         <button class="btn-primary" onclick="document.getElementById('programs').scrollIntoView({behavior:'smooth'})">
@@ -920,18 +939,21 @@
           <img class="program-photo" src="images/prog-experience.jpg" alt="" loading="lazy" style="object-position: 30% center;">
           <div class="program-name">체험 다이빙</div>
           <div class="program-desc">수영을 못해도 괜찮아요. 잠수풀장에서 안전하게 첫 프리다이빙을 경험해보세요.</div>
+          <div class="program-price"><b>1인 10만원</b><small>🎁 2인 이상 오면 1인 9만원 · 장비 포함</small></div>
           <span class="program-tag">입문 추천</span>
         </a>
         <a href="freediving.html" class="program-card">
           <img class="program-photo" src="images/prog-freediving.jpg" alt="" loading="lazy">
           <div class="program-name">성인 프리다이빙</div>
           <div class="program-desc">국제 자격증 취득 과정. 체계적인 커리큘럼으로 실력을 단계별로 쌓아갑니다.</div>
+          <div class="program-price"><b>AIDA 1 · 20만원부터</b><small>🎁 AIDA 1+2 패키지 45만원</small></div>
           <span class="program-tag">자격증 취득</span>
         </a>
         <a href="instructor.html" class="program-card">
           <img class="program-photo" src="images/prog-instructor.jpg" alt="" loading="lazy" style="object-position: center 55%;">
           <div class="program-name">강사 과정</div>
           <div class="program-desc">프리다이빙을 직업으로. 전문 강사 자격증 취득 및 실전 교육 역량을 키웁니다.</div>
+          <div class="program-price"><b>200만원</b><small>🎁 장비·교재·자격증 발급비 포함</small></div>
           <span class="program-tag">전문가 과정</span>
         </a>
         <a href="kids.html" class="program-card program-new">
@@ -939,6 +961,7 @@
           <span class="new-badge">NEW 오픈</span>
           <div class="program-name">키즈 프리다이빙</div>
           <div class="program-desc">만 6세부터! AIDA 돌핀·주니어 과정. 아이의 속도에 맞춘 1:1 수업, 장비 무상 렌탈.</div>
+          <div class="program-price"><b>1회 15만원부터</b><small>🎁 월 4회면 회당 12만원 · 장비 무료</small></div>
           <span class="program-tag">어린이 전용</span>
         </a>
         <a href="https://pf.kakao.com/_exhUms/chat" target="_blank" rel="noopener" class="program-card program-soon" aria-label="스쿠버다이빙 (오픈 예정) - 카카오톡으로 문의하기">
