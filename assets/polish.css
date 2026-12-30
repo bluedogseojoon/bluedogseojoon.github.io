@@ -382,7 +382,7 @@ nav .nav-links a { color:#e3eff6; white-space:nowrap; font-weight:600 }
 .hero.hero-main { background-blend-mode:normal; background-color:#0a1628; }
 .hero-main .hero-content {max-width:none}
 .hero-main .scroll-hint {display:none}
-.hero-main .btn-primary,.hero-main .btn-outline {border-radius:12px; font-weight:700; min-height:50px; padding:15px 24px; font-size:16px}
+.hero-main .btn-primary,.hero-main .btn-outline {display:inline-flex; align-items:center; justify-content:center; text-align:center; border-radius:12px; font-weight:700; min-height:50px; padding:15px 24px; font-size:16px}
 .hero-main .btn-primary {background:#2563a8; color:#fff}
 .hero-main .btn-primary::after {content:' ↓'; margin-left:6px}
 .hero-main .btn-primary:hover {background:#1d4f8a}
